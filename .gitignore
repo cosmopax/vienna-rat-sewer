@@ -1,0 +1,15 @@
+# Unreal Engine / IDE
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vscode/
+.vs/
+*.VC.db
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.user
+# macOS
+.DS_Store
